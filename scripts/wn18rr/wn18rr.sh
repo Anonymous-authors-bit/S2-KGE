@@ -1,0 +1,15 @@
+python main.py --gpus "0," --max_epochs=20  --num_workers=32 \
+   --model_name_or_path  "/Wmj/SSTKGE-main/SSTKGE/Pre-trained_models/bert-base-uncased" \
+   --accumulate_grad_batches 1 \
+   --model_class SSTKGE \
+   --batch_size 128 \
+   --checkpoint "/Wmj/SSTKGE-main/SSTKGE/rel/checkpoint/wn-hits10=0.90.ckpt" \
+   --pretrain 0 \
+   --bce 0 \
+   --check_val_every_n_epoch 1 \
+   --overwrite_cache \
+   --data_dir dataset/wn18rr \
+   --eval_batch_size 256 \
+   --max_seq_length 64 \
+   --max_triplet 2 \
+   --lr 1e-5
